@@ -1,0 +1,14 @@
+{
+  "ideas": "food delivery app in india ",
+  "steps": [
+    "Research competitors",
+    "Define user personas",
+    "Write PRD skeleton",
+    "Create API design",
+    "Validate with QA agent"
+  ],
+  "outputs": [
+    "PRD.md",
+    "api_design.json"
+  ]
+}

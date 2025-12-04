@@ -1,0 +1,21 @@
+# Environment variables
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs (auto-generated)
+outputs/*
+plans/*.json
+research/*.json
+
+# Logs
+logs/
+
+# System and editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
